@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SGHSS - Sistema de Gestão Hospitalar</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <h1>Cadastro de Pacientes - SGHSS</h1>
+
+    <form id="formPaciente">
+        <input type="hidden" id="id" />
+        <input type="text" id="nome" placeholder="Nome do Paciente" required />
+        <input type="text" id="cpf" placeholder="CPF" required />
+        <input type="date" id="dataNascimento" required />
+        <button type="submit">Salvar</button>
+    </form>
+
+
+    <table id="tabelaPacientes">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>CPF</th>
+                <th>Data de Nascimento</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <div id="mensagem" class="mensagem"></div>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>
