@@ -1,85 +1,127 @@
- body {
-   font-family: Arial, sans-serif;
-   margin: 20px;
-   background-color: #f8f9fa;
- }
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f8f9fa;
+}
 
- h1 {
-   text-align: center;
-   color: #333;
- }
+h1 {
+  text-align: center;
+  color: #333;
+}
 
- form {
-   margin-bottom: 20px;
-   display: flex;
-   flex-direction: column;
-   max-width: 400px;
-   margin: 0 auto 20px;
-   gap: 10px;
- }
+.container {
+  max-width: 900px;
+  margin: auto;
+}
 
- input,
- button {
-   padding: 10px;
-   border-radius: 6px;
-   border: 1px solid #ccc;
-   font-size: 16px;
- }
+form {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 0 auto 20px;
+  gap: 10px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
 
- button {
-   background-color: #007bff;
-   color: white;
-   border: none;
-   cursor: pointer;
- }
+input,
+button {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
 
- button:hover {
-   background-color: #0056b3;
- }
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
 
- table {
-   width: 100%;
-   border-collapse: collapse;
-   margin-top: 20px;
- }
+button:hover {
+  background-color: #0056b3;
+}
 
- th,
- td {
-   border: 1px solid #ddd;
-   padding: 8px;
-   text-align: center;
- }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
 
- th {
-   background-color: #007bff;
-   color: white;
- }
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
 
- .mensagem {
-   position: fixed;
-   bottom: 20px;
-   right: 20px;
-   background-color: #333;
-   color: #fff;
-   padding: 12px 20px;
-   border-radius: 10px;
-   opacity: 0;
-   pointer-events: none;
-   transition: opacity 0.5s, transform 0.5s;
-   transform: translateY(20px);
-   z-index: 999;
- }
+th {
+  background-color: #007bff;
+  color: white;
+}
 
- .mensagem.mostrar {
-   opacity: 1;
-   transform: translateY(0);
-   pointer-events: auto;
- }
+tbody tr:hover {
+  background-color: #f1f3f5;
+}
 
- .mensagem.sucesso {
-   background-color: #28a745;
- }
+.btn-acao {
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
 
- .mensagem.erro {
-   background-color: #dc3545;
- }
+.btn-editar {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.btn-excluir {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-editar:hover {
+  background-color: #e0a800;
+}
+
+.btn-excluir:hover {
+  background-color: #bd2130;
+}
+
+.mensagem {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #333;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 10px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  transform: translateY(20px);
+  z-index: 999;
+}
+
+.mensagem.mostrar {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.mensagem.sucesso {
+  background-color: #28a745;
+}
+
+.mensagem.erro {
+  background-color: #dc3545;
+}
